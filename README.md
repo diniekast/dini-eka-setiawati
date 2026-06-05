@@ -23,9 +23,9 @@ Manajemen lulusan dengan 3+ tahun pengalaman dalam dampak sosial, manajemen admi
   <img src="https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge&logo=google-workspace&logoColor=white" />
 </p>
 
-- **Data Analysis & Visualization:** SQL, Excel (Advanced), Tableau, Predictive Modeling[cite: 2].
-- **IS Support & Workflow:** System Administration, Automated Document Generation, Error Tracking[cite: 2].
-- **Project Management:** Stakeholder Communication, Timeline & Budget Oversight[cite: 2].
+- **Data Analysis & Visualization:** SQL, Excel (Advanced), Tableau, Predictive Modeling.
+- **IS Support & Workflow:** System Administration, Automated Document Generation, Error Tracking.
+- **Project Management:** Stakeholder Communication, Timeline & Budget Oversight.
 
 ---
 
