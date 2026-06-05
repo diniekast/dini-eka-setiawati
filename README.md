@@ -46,7 +46,7 @@ Manajemen lulusan dengan 3+ tahun pengalaman dalam dampak sosial, manajemen admi
 
 ## 📬 Kontak & Profil
 - **LinkedIn:** [linkedin.com/in/diniekasetiawati](https://linkedin.com/in/diniekasetiawati)
-- **Email:** diniekasetiaw07@email.com[cite: 2]
+- **Email:** diniekasetiaw07@email.com
 - **Portfolio:** [Link ke Portofolio Live Anda]
 
 ---
